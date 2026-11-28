@@ -9,7 +9,14 @@ A task becomes `done` in the pull request that delivers it (the status is set in
 takes effect when the pull request merges). `in-progress` and `review` exist only on the task branch; `main`
 shows `todo`, `blocked` or `done`.
 
-## Current phase: 5 - Demo and write-up
+## Current phase: none open
+
+Phase 5 was the last planned phase, and its gate is signed off. No phase is open: new work starts from the
+Backlog when the owner plans a phase.
+
+## Phase 5 - Demo and write-up (complete)
+
+All seven tasks are done. The owner signed off the gate on 2026-11-29.
 
 A first-time reader, such as a recruiter or an interviewer, learns from the README and the pages it links what
 Tollgate does, what was measured and what was found. Every figure can be traced to a committed report or a
@@ -28,26 +35,26 @@ no new dependency, no new image and no `app/` change. The contract is unchanged.
 ADR-0019 was accepted by the owner as written the same day. The owner also approved the card sizes,
 including T-506 above the plan threshold, and runs the localhost runs of T-502 and T-505 by hand, as in T-409.
 
-**Gate (owner signs off):**
+**Gate (signed off by the owner, 2026-11-29):**
 
-- [ ] Every Phase 5 task is `done`, and `python scripts/check.py` is green locally and in CI
+- [x] Every Phase 5 task is `done`, and `python scripts/check.py` is green locally and in CI
 - [x] ADR-0019 accepted or revised, and ADR-0017's status line names it (accepted as written 2026-11-26)
-- [ ] Every figure in the README, `docs/findings.md`, `docs/benchmarks.md` and `docs/demo.md` comes from a
+- [x] Every figure in the README, `docs/findings.md`, `docs/benchmarks.md` and `docs/demo.md` comes from a
       committed report or a recorded transcript, with its settings, and a figure from an invalid run is called
       invalid wherever it appears
-- [ ] The throughput ceiling's cause is stated only as far as T-502's recorded measurements show it; otherwise
+- [x] The throughput ceiling's cause is stated only as far as T-502's recorded measurements show it; otherwise
       it is "suspected, unconfirmed", or "not reproduced" if T-502 found that it does not reproduce
-- [ ] The README's first screen states what Tollgate is and the three findings, with links to their sources,
+- [x] The README's first screen states what Tollgate is and the three findings, with links to their sources,
       and neither the README nor ARCHITECTURE calls anything built "planned" or anything unbuilt "built"
-- [ ] Every edge in every diagram is backed by a line of code, `compose.yaml`, the `Dockerfile` or a file in
+- [x] Every edge in every diagram is backed by a line of code, `compose.yaml`, the `Dockerfile` or a file in
       `deploy/`
-- [ ] No key, token or other secret appears in any committed file, transcript or screenshot
-- [ ] Every commit is authored by the owner, with no co-author trailers
+- [x] No key, token or other secret appears in any committed file, transcript or screenshot
+- [x] Every commit is authored by the owner, with no co-author trailers
 
-## Phase 4 - Operations (complete; one gate item carried to Phase 5)
+## Phase 4 - Operations (complete)
 
 All nine tasks are done. The owner signed off the gate on 2026-11-26, except the item "README and ARCHITECTURE
-describe what is built", which stays open and is delivered in Phase 5 by T-504 and T-506.
+describe what is built", which was delivered in Phase 5 by T-504 and T-506 and signed off on 2026-11-29.
 
 Every request writes one JSON log line built only from bounded fields, and `/metrics`, behind a token of its
 own, exports Prometheus metrics written with the standard library. These include the settle cap, the reply size
@@ -59,7 +66,7 @@ Every figure comes from the owner's recorded runs. No new dependency. Planned 20
 were accepted by the owner as written the same day, and ADR-0018 with one added line on the lag threshold.
 The owner also approved the card sizes, including the five above the plan threshold.
 
-**Gate (signed off by the owner, 2026-11-26, except the README and ARCHITECTURE item, carried to T-504 and
+**Gate (signed off by the owner, 2026-11-26; the README and ARCHITECTURE item on 2026-11-29, after T-504 and
 T-506):**
 
 - [x] Every Phase 4 task is `done`, and `python scripts/check.py` is green locally and in CI
@@ -80,7 +87,7 @@ T-506):**
       `container` job only, the image and wheel downloads and the localhost traffic to its own Compose stack
       (ADR-0017)
 - [x] Every Phase 4 task that adds tests has a mutation table with no unexplained survivor
-- [ ] README and ARCHITECTURE describe what is built, and every claim comes from a recorded run
+- [x] README and ARCHITECTURE describe what is built, and every claim comes from a recorded run
 - [x] Every commit is authored by the owner, with no co-author trailers
 
 ## Phase 3 - Semantic caching (complete)
@@ -239,7 +246,7 @@ below are in delivery order; the cards further down are listed by ID.
 | T-504 | ARCHITECTURE refresh: deployment and component diagrams | 5 | done | ADR-0019 accepted |
 | T-505 | The text demo | 5 | done | ADR-0019 accepted |
 | T-506 | README rewrite, findings first | 5 | done | T-503, T-504, T-505 |
-| T-507 | Phase 5 close-out and TASKS housekeeping | 5 | todo | T-506 |
+| T-507 | Phase 5 close-out and TASKS housekeeping | 5 | done | T-506 |
 
 ---
 
@@ -2347,7 +2354,7 @@ below are in delivery order; the cards further down are listed by ID.
 
 ### T-507 - Phase 5 close-out and TASKS housekeeping
 
-- **Status:** todo
+- **Status:** done
 - **Goal:** `docs/TASKS.md` and `docs/DECISIONS.md` show the project's state at the end of Phase 5.
 - **Context:** `docs/TASKS.md` (the phase sections, the board, Later phases, the Backlog), the DECISIONS index.
 - **Depends on:** T-506.
@@ -2372,11 +2379,11 @@ below are in delivery order; the cards further down are listed by ID.
 
 | Phase | Epic |
 | --- | --- |
-| 1 | Token-aware rate limiting: planned 2026-11-12 as T-101 to T-108 (see the current phase) |
-| 2 | Model routing: planned 2026-11-13 as T-201 to T-207; T-208, T-209 and T-210 added 2026-11-14 (see the current phase) |
-| 3 | Semantic caching: planned 2026-11-21 as T-301 to T-307 (see the current phase) |
-| 4 | Operations: Docker Compose, observability, reproducible load benchmarks: planned 2026-11-23 as T-401 to T-409 (see the current phase) |
-| 5 | Demo and write-up: planned 2026-11-26 as T-501 to T-507 (see the current phase) |
+| 1 | Token-aware rate limiting: planned 2026-11-12 as T-101 to T-108; done |
+| 2 | Model routing: planned 2026-11-13 as T-201 to T-207; T-208, T-209 and T-210 added 2026-11-14; done |
+| 3 | Semantic caching: planned 2026-11-21 as T-301 to T-307; done |
+| 4 | Operations: Docker Compose, observability, reproducible load benchmarks: planned 2026-11-23 as T-401 to T-409; done |
+| 5 | Demo and write-up: planned 2026-11-26 as T-501 to T-507; done |
 
 ### Requirements that carry into the task cards
 
@@ -2462,8 +2469,9 @@ Not scheduled. Each item becomes a task card when a phase is planned.
   mutation pass found that a non-breaking space next to the token, a lookalike scheme (`Bearerx`, `Bearer2`,
   `xBearer`) and a non-ASCII token were unpinned there. Nobody has checked whether the API-key tests pin them.
   Mutate that path, add the missing tests, and fix any real gap (T-404 review, owner decision to track it).
-- **Image publishing:** publish the image to the GitHub Container Registry on pushes to `main`, decided with
-  the Phase 5 demo (ADR-0017).
+- **Image publishing:** revisit if a hosted instance is added. ADR-0019 decided not to publish the image, because
+  with no hosted instance nothing would use it, and publishing would add CI's first write permission (ADR-0017,
+  ADR-0019).
 - **TLS in front of the gateway:** an example reverse-proxy configuration for a host reachable from outside
   (ADR-0017).
 
@@ -2556,3 +2564,4 @@ Not scheduled. Each item becomes a task card when a phase is planned.
 | 2026-11-28 | T-504 | Done. `docs/ARCHITECTURE.md` describes what is built. The status line says Phase 4 is complete, and the line saying sections 2 to 4 describe the target design is replaced by a built or not built label on every part: the overview bullets, a Not built list (routing by cost, latency, load or health; same-target retries, cooldowns and a request deadline; streaming; a shared cache; a published image and a hosted demo; TLS), the headings of sections 2 to 5.2, a Status column in the stage table and the 5.1 bullets. The request-flow diagram was redrawn from `app/api/chat.py`: authentication before validation, the 401, 400, 404, 429 and 502 paths, the cache hit, miss and skip paths, and `RequestMiddleware` reporting every completed request to the log first and the metrics second; the overview line on routing rules (cost, size, health) was corrected to the alias with ordered fallback. A deployment diagram from `compose.yaml`, the `Dockerfile` and `deploy/` shows the client on `127.0.0.1:8000`, the non-root gateway with one uvicorn process, `redis:7.4.12` with no published port, Ollama in its opt-in profile (dashed, used only if a route or the cache points at it), the route file mounted read-only, logs on stdout through `deploy/logging.json`, and Prometheus dashed and outside the stack. A component diagram in the new section 5.2 draws the six packages and three top-level modules with 29 arrows in import direction. Section 5's layout gains the missing scripts, the docs files and the root files; the `app/observability/` modules are listed in full. Section 3's interfaces are unchanged apart from the heading. About 230 changed lines (174 added, 55 removed), against about 150 on the card. Not changed, reported: section 6 mentions a `.env.example` that does not exist, and README.md still calls ARCHITECTURE the target design (T-506). The Phase 4 gate item on README and ARCHITECTURE stays open for T-506. No `app/` change, no dependency, no test; the contract is unchanged | `python scripts/check.py` passed just now (exit 0: ruff, format, mypy strict, contract, 2477 tests passed, 45 deselected); no test is added, so there is no mutation table; verifier, round one: FAIL on prose only (every request was said to write a JSON line, but a cancelled request is not logged and the line exists only under `deploy/logging.json`), with the component diagram matching a fresh ast import scan (29 edges drawn, 29 in code, 0 missing, 0 extra, no type-only import), all 31 request-flow and 6 deployment edges backed by a code, `compose.yaml`, `Dockerfile` or `deploy/` line, every part labelled, a Mermaid safe-subset lint clean on all three blocks, section 3 byte-identical to main, and each checker shown to fail on a mutated input; round two: PASS on every criterion; reviewer, round one: APPROVE with 4 Minor (the same logging claim, the client drawn outside the host box, an orphan line after the reflow, three of six observability modules listed), all fixed; round two: APPROVE with 1 Minor (the log node said JSON line), fixed and rechecked with the lint, the import check and the check command; OWNER-CHECK confirmed by the owner on 2026-11-28: all three diagrams render on the pull request page with no syntax error; files: `docs/ARCHITECTURE.md`, `docs/TASKS.md` |
 | 2026-11-28 | T-505 | Done. `docs/demo.md` records one run of the sequence, made by the owner by hand on 2026-11-28 on the Compose stack (Redis limiter, `deploy/routes.compose.json`) at commit `9577b4a`, on Windows 11 with Docker 29.9.3 and Compose v5.7.1, with `TOLLGATE_TOKENS_PER_MINUTE=60` set for the run: `GET /health` 200; a chat completion through the mock, 200 with `x-tollgate-provider`, `x-tollgate-fallbacks` and the three `x-ratelimit-*-tokens` headers; no key, 401; a fresh second key sending a 25-word request twice, 200 and then 429 with `Retry-After: 29`; a `/metrics` counter excerpt chosen by a quoted `grep`; and the JSON request records. Output is pasted unedited; the one elision (the image build progress) is marked. The keys and the token were made fresh in shell variables, and no value appears on the page. Step 7 (the semantic cache) was not run, because it needs a local Ollama, and the page says so. OWNER-CHECK: the owner ran the sequence (confirmed by the pasted transcript) and chose no screenshots, so `docs/demo/` does not exist. Verification: the output blocks and commands matched the transcript mechanically; an in-process TestClient replay (memory limiter, the same route file) matched every status code and header name; `scripts/check.py` green. Review: round one CHANGES REQUIRED (the metrics line selection was misdescribed, the estimate and Retry-After figures were unexplained, an end time had no source, the threshold sentence dropped its qualifier, and the healthcheck was stated as a fact instead of the likely source); round two APPROVE | `docs/demo.md`; `docs/TASKS.md` |
 | 2026-11-29 | T-506 | Done. `README.md` is rewritten in the card's order: a one-sentence description and the badges; "What I found" with the three findings, each linking its section of `docs/findings.md`; "See it run" with two excerpts of `docs/demo.md` (the 200 with its headers and the 429 with `Retry-After`); a table of the eight built features with their ADRs and a not-built line; the request-flow diagram copied byte for byte from ARCHITECTURE section 2; how it was built (pull requests only, mutation checks, the contract snapshot, evidence-first figures, the current CI run and a short tech-stack table); Compose and bare uvicorn; limitations brought up to date; and the documentation table with findings, benchmarks and demo, and the ADR table through 0019. The stale Phase 3 status, "No performance figures yet", the planned Compose, metrics and benchmarks and "None" under operations are gone. CI figures from run `46175054030` on `main` at `e25f5f7`: 15 contract tests, 2,477 passed with 45 deselected, those 45 limiter cases against `redis:7.4.12`, and the `container` job's five smoke requests. The file went from 258 to 200 lines, 352 changed lines, within the approved size. Verification: round one FAIL (a sentence with the derived 150 ms bound lacked "invalid", the mock was grouped with the httpx adapters, and the headers' wording went beyond ADR-0008), round two FAIL (the re-run was scoped to the 100/s case only, when it covered B with the memory limiter at 50/s and 100/s and the A and C controls), round three PASS with 0 figure mismatches. Review: round one CHANGES REQUIRED (Major: the cache being off by default was attributed to Finding 1, which findings.md says did not cause it; 13 Minor, including limitations from the old README restored and two Backlog limitations added), rounds two and three APPROVE. OWNER-CHECK confirmed by the owner on 2026-11-29: the badges and the diagram render on the pull request, the first screen shows the description, "What I found" and "See it run", and each finding reads as two or three lines | `README.md`; `docs/TASKS.md`; the `protect-main` ruleset read back on 2026-11-29 with `gh api repos/apoorvrajdev/tollgate/rulesets/26862192`: enforcement active, `bypass_actors` empty, pull requests with merge commits only, required checks `lint and test` and `container` |
+| 2026-11-29 | T-507 | Done. The owner signed off the Phase 5 gate on 2026-11-29, and with it Phase 4's carried item "README and ARCHITECTURE describe what is built", delivered by T-504 and T-506. The current-phase header now says no phase is open, Phase 5 is marked complete, and every row of Later phases is marked done. Gate evidence: every T-501 to T-506 card done, with CI run `46177565179` on `main` at `caf45bf` green; the verifiers of T-501 to T-503 and T-506 found no figure mismatch, and T-505's output blocks matched the owner's transcript mechanically; the README's first screen confirmed by the owner in T-506; every diagram edge backed in T-504's verifier table; a scan of the 185 tracked files for key, token and private-key patterns found only test fixtures (`SENTINEL` values and placeholder keys such as `test-key`), no real key, token or private key, and no committed image; all 329 commits on `main` are authored with the owner's email (one, the skeleton commit `7370304`, under the name `apoorvrajdev`; the 71 merge commits and the root commit `558f4e3` are committed by GitHub) and none has an attribution trailer. The DECISIONS index was already current (ADR-0017 amended by ADR-0019, ADR-0019 Accepted) and is unchanged. Backlog: "Image publishing" reworded to "revisit if a hosted instance is added" (ADR-0019); the throughput item already stated what T-502 left open and is unchanged; no other item was closed by a Phase 5 task, since Phase 5 changed no code. Added at the owner's request: `docs/setup.md` no longer says the Compose stack has not run on the owner's machine (it ran for T-505's demo on 2026-11-28), and the `docs/benchmarks.md` Not run row now reads "A load run on the Compose stack". Verification: round one FAIL on three Log-row wordings (the secret-scan fixtures, the merge commits' committer, the T-505 evidence) and round two FAIL on one count (71 merge commits, not 72), all fixed; board and cards 46 of 46 matching; 21 Backlog items all still open; every Log row has four cells (Python scan of unescaped pipes); `scripts/check.py` green; no test added, so no mutation table. Review: APPROVE with five Minor findings, four applied; the benchmarks.md Reason cell was left as the owner approved it | `docs/TASKS.md`; `docs/setup.md`; `docs/benchmarks.md` |
