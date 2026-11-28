@@ -336,8 +336,9 @@ docker compose down
     `TOLLGATE_CACHE_SIMILARITY_THRESHOLD` and `TOLLGATE_CACHE_EMBEDDER_URL=http://ollama:11434` to the `gateway`
     service's `environment`. Without the URL, the gateway looks for Ollama on its own `localhost`, which is the
     container itself.
-- CI's `container` job starts this stack and sends smoke requests. It has not been run on the owner's machine:
-  [benchmarks.md](benchmarks.md) records it as not run.
+- CI's `container` job starts this stack and sends smoke requests. The owner also ran it by hand on 2026-11-28
+  (Windows 11, Docker 29.9.3) for the recorded demo in [demo.md](demo.md). No load benchmark has been run against
+  it: [benchmarks.md](benchmarks.md) records that as not run.
 
 ### One process per container
 
