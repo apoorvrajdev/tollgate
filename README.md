@@ -7,6 +7,19 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
+## 🎬 Product Demo
+<div align="center">
+
+A short technical demo of Fraud Radar's real-time fraud scoring, explainability and analyst workflow.
+
+
+https://github.com/user-attachments/assets/ffb882cc-e56d-46af-a5be-ab23bf78f459
+
+
+**▶ Watch the 24-second demo**
+</div>
+---
+
 ## What I found
 
 Three results, each told in full, with its method and limits, in [`docs/findings.md`](docs/findings.md).
